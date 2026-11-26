@@ -34,7 +34,7 @@ def electromagnet_off():
     pca.channels[EM_CHANNEL].duty_cycle = 0x0000  # OFF
 
 
-print("Initializing components...")
+print("Initialising components...")
 main_lift = Servo(PIN_MAIN_LIFT)
 left_motor = Servo(PIN_LEFT_MOTOR)
 right_motor = Servo(PIN_RIGHT_MOTOR)
